@@ -91,7 +91,9 @@ It illustrates six interconnected tables, their Primary Keys (PK), Foreign Keys 
 
 ### Complete Database ER Diagram
 
-![Employee Management System ER Diagram](images/employee-management-er.png)
+## 🗺️ Entity Relationship Diagram
+
+![Employee Management System ER Diagram](images/er.img.png)
 
 ### Database Relationships
 
